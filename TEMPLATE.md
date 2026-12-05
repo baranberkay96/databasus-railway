@@ -1,10 +1,10 @@
-# Databasus v3 Postgres Backups and Restore: Railway template spec
+# Databasus Postgres Backups and Restore: Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Databasus v3 Postgres Backups and Restore** (`v3` = pinned release v3.61.0; the project tags releases with `v`) |
+| Name | **Databasus Postgres Backups and Restore** (`v3` = pinned release v3.61.0; the project tags releases with `v`) |
 | Description | Scheduled database backups to S3 with a dashboard, alerts and restore. (70 chars) |
 | Category | Storage |
 | Tags | databasus, backup, postgres, postgresql, mysql, mariadb, mongodb, s3, restore, pg-dump |

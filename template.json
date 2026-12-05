@@ -1,5 +1,5 @@
 {
-  "name": "Databasus v3 Postgres Backups and Restore",
+  "name": "Databasus Postgres Backups and Restore",
   "description": "Scheduled database backups to S3 with a dashboard, alerts and restore.",
   "category": "Storage",
   "tags": [
@@ -146,5 +146,6 @@
   },
   "buckets": [
     "Bucket"
-  ]
+  ],
+  "idSeed": "Databasus v3 Postgres Backups and Restore"
 }
